@@ -1,0 +1,23 @@
+{
+  "name": "redis-explorer",
+  "version": "0.0.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "private": true,
+  "backstage": {
+    "role": "frontend-plugin"
+  },
+  "dependencies": {
+    "@backstage/core-components": "^0.18.5",
+    "@backstage/core-plugin-api": "^1.12.1",
+    "@material-ui/core": "^4.12.2",
+    "react": "^18.0.2",
+    "react-use": "^17.2.4"
+  },
+  "devDependencies": {
+    "@backstage/cli": "^0.35.2"
+  },
+  "files": [
+    "dist"
+  ]
+}

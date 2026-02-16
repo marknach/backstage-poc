@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(grep:*)",
+      "WebFetch(domain:hub.docker.com)",
+      "WebSearch",
+      "Bash(docker pull:*)",
+      "Bash(docker inspect:*)",
+      "Bash(docker run:*)",
+      "Bash(for tag in \"7.2\" \"7.0\" \"8.0\" \"8\" \"latest\")",
+      "Bash(do echo \"Testing: $tag\")",
+      "Bash(done)",
+      "Bash(xargs cat:*)",
+      "Bash(yarn workspaces list:*)",
+      "Bash(yarn info:*)",
+      "Bash(yarn why:*)",
+      "Bash(yarn tsc:*)"
+    ]
+  }
+}

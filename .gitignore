@@ -54,3 +54,13 @@ e2e-test-report/
 
 # Cache
 .cache/
+
+# Docker Compose overrides (for developer-specific customization)
+docker-compose.override.yml
+
+# Docker-related files
+.docker/
+
+# Redis dump files
+dump.rdb
+appendonly.aof
